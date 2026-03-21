@@ -48,8 +48,8 @@ export default function App() {
   return (
     // <SendMoney />
     // <Transfert />
-    <View style={{ flex: 1, justifyContent: 'center', alignItems: 'center' }}>
-      <Text style={{ fontSize: 20, fontWeight: 'bold' }}>Hello</Text>
+    <View>
+      
     </View>
   )
 }
