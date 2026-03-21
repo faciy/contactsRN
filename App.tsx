@@ -9,7 +9,6 @@ export default function App() {
   return (
     <View>
       <Text>Hello</Text>
-      <Button title="Send Money" onPress={() => {}} />
     </View>
   )
 }
