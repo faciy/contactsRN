@@ -6,8 +6,6 @@ import messaging from '@react-native-firebase/messaging';
 
 export default function App() {
 
-  
-
   return (
     <View>
 
