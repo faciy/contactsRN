@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "469347541771",
+    "project_id": "testpushnotif-f69a5",
+    "storage_bucket": "testpushnotif-f69a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:469347541771:android:23aa7e903ef2302c60380e",
+        "android_client_info": {
+          "package_name": "com.awesomeproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6et7KjPnVYsNxu4saJoyxq_bFEVlb3eo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
